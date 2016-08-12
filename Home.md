@@ -1,6 +1,8 @@
 Selamat datang di wiki stardict-quick-achinese!
 
-Pada wiki ini akan di jelaskan bagaimana cara menyunting kamus bahasa Aceh di StarDict
+Pada wiki ini akan di jelaskan bagaimana cara menyunting kamus bahasa Aceh di StarDict.
+Silahkan unduh [Kamus umum Indonesia - Aceh](http://acehbooks.org/pdf/ACEH_03182.pdf)
+sebagai referensi.
 
 Fork terlebih dahulu repositori stardict-quick-achinese ke akun github Anda:
 
