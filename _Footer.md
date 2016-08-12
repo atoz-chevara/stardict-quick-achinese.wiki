@@ -1,0 +1,1 @@
+Silahkan laporkan masalah Anda pada halaman [Issue](https://github.com/atoz-chevara/stardict-quick-achinese/issues)
